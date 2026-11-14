@@ -9,6 +9,7 @@ import UserRoutes from "./Kambaz/Users/routes";
 import CourseRoutes from "./Kambaz/Courses/routes";
 import ModuleRoutes from "./Kambaz/Modules/routes";
 import AssignmentRoutes from "./Kambaz/Assignments/routes";
+import QuizRoutes from "./Kambaz/Quizzes/routes";
 import EnrollmentRoutes from "./Kambaz/Enrollments/routes";
 import Lab6 from "./Lab6/index";
 const CONNECTION_STRING =
@@ -44,6 +45,7 @@ UserRoutes(app);
 CourseRoutes(app);
 ModuleRoutes(app);
 AssignmentRoutes(app);
+QuizRoutes(app);
 EnrollmentRoutes(app);
 Lab5(app);
 Lab6(app);
