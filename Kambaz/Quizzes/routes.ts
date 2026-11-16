@@ -1,7 +1,9 @@
 import QuizzesDao from "./dao";
+import AttemptsDao from "../Attempts/dao";
 import { requireUser, requireFaculty } from "../authorize";
 export default function QuizRoutes(app) {
   const dao = QuizzesDao();
+  const attemptsDao = AttemptsDao();
   const isFaculty = (req) => req.session["currentUser"].role === "FACULTY";
   const findQuizzesForCourse = async (req, res) => {
     const { cid } = req.params;
@@ -30,6 +32,7 @@ export default function QuizRoutes(app) {
   const deleteQuiz = async (req, res) => {
     const { qid } = req.params;
     const status = await dao.deleteQuiz(qid);
+    await attemptsDao.deleteAttemptsForQuizzes([qid]);
     res.send(status);
   };
   const updateQuiz = async (req, res) => {
