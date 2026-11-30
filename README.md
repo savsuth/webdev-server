@@ -113,8 +113,8 @@ The quiz routes:
 | `GET /api/quizzes/:qid/attempts/last` | signed in | The user's last attempt, or `null` |
 
 The other routes cover users (`/api/users`, sign up, sign in, sign out, profile), courses,
-modules, assignments and enrollments. Every route except sign up, sign in, sign out and profile
-requires a signed-in user, and only faculty create, edit or delete courses and course content.
+modules, assignments and enrollments. Every route except sign up, sign in and sign out requires a
+signed-in user, and only faculty create, edit or delete courses and course content.
 
 ## Deployment <a name = "deployment"></a>
 The `project` branch is deployed on Render at
