@@ -23,7 +23,7 @@ the server grades and stores every attempt.
 This repository is the server: a Node.js and Express application that stores users, courses,
 modules, assignments, enrollments, quizzes and attempts in MongoDB and exposes them as a REST API.
 The client, a Next.js application, is at
-[github.com/savsuth/webdev-client](https://github.com/savsuth/webdev-client). The design and user
+[github.com/savsuth/webdev-client](https://github.com/savsuth/webdev-client/tree/project). The design and user
 document is
 [docs/design-and-user-guide.md](https://github.com/savsuth/webdev-client/blob/project/docs/design-and-user-guide.md)
 in the client repository.
@@ -131,7 +131,7 @@ with the same `mongoimport` loop and the Atlas connection string.
 - [tsx](https://tsx.is/) and [nodemon](https://nodemon.io/) - running TypeScript
 
 ## Authors <a name = "authors"></a>
-- Aasav Suthar, CS 5610, Section 1 - design and implementation
+- Aasav Suthar, CS 5610, Section 2 - design and implementation
 
 ## Acknowledgements <a name = "acknowledgement"></a>
 - The Kambaz application and the CS 5610 course material it is built on
