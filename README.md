@@ -1,6 +1,6 @@
 # Kambaz Quizzes: Server
 
-The HTTP API behind Kambaz Quizzes, an integrated quiz and assessment system for the Kambaz learning management system.
+The HTTP API behind Kambaz Quizzes, an integrated quiz and assessment module for the Kambaz learning management system.
 
 ## Table of Contents
 
@@ -15,13 +15,13 @@ The HTTP API behind Kambaz Quizzes, an integrated quiz and assessment system for
 
 ## About
 
-Kambaz Quizzes is the CS 5610 final project, extending the existing Kambaz course application with an integrated quiz and assessment system. Faculty members can create quizzes with multiple-choice, true/false, and fill-in-the-blank questions, configure quiz settings such as availability dates, due dates, access codes, and attempt limits, and preview quizzes before publishing them. Students can take published quizzes, while the server automatically grades and stores their submitted attempts.
+Kambaz Quizzes is the Web Development final project. It extends the existing Kambaz learning management system with an integrated quiz and assessment module. Faculty members can create quizzes with multiple-choice, true/false, and fill-in-the-blank questions, configure settings such as availability dates, due dates, access codes, and attempt limits, and preview quizzes before publishing them. Students can take published quizzes, and the server automatically grades and stores their submitted attempts.
 
 This repository contains the server-side application, built using Node.js and Express, with MongoDB for data storage. It stores users, courses, modules, assignments, enrollments, quizzes, and quiz attempts, and exposes these resources through a REST API.
 
 The client-side application, built using Next.js, is available in the [webdev-client](https://github.com/savsuth/webdev-client/tree/project) repository. The project design and user documentation are available in [docs/design-and-user-guide.md](https://github.com/savsuth/webdev-client/blob/project/docs/design-and-user-guide.md) in the client repository.
 
-The project is maintained on the `project` branch.
+The project is maintained on the `project` branch; the default `main` branch holds earlier course assignments.
 
 ## Getting Started
 
@@ -117,7 +117,7 @@ The remaining API routes handle users, sign-up, sign-in, sign-out, profile manag
 
 ## Deployment
 
-The project branch is deployed on Render:
+The `project` branch is deployed on Render:
 
 [webdev-server-aasav-project.onrender.com](https://webdev-server-aasav-project.onrender.com)
 
