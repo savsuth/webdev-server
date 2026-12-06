@@ -12,7 +12,6 @@ The HTTP API behind Kambaz Quizzes, an integrated quiz and assessment system for
 - [Deployment](#deployment)
 - [Built Using](#built-using)
 - [Authors](#authors)
-- [Acknowledgements](#acknowledgements)
 
 ## About
 
@@ -138,8 +137,3 @@ To populate the deployed database, load the seed data into Atlas using the same 
 **Aasav Suthar**  
 CS 5610, Section 2  
 Design and Implementation
-
-## Acknowledgements
-
-- The Kambaz application and the CS 5610 course materials on which this project is based
-- The project requirements available at [kambaz.dev/project/quizzes](https://kambaz.dev/project/quizzes)
